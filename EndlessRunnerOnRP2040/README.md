@@ -41,7 +41,7 @@ The game uses a fixed player position near the left of the screen while building
 
 | Part | Recommended |
 |---|---|
-| Microcontroller | [Seeed Studio XIAO RP2040 Plus](https://www.seeedstudio.com/affiliate-placeholder) |
+| Microcontroller | [Seeed Studio XIAO RP2040 Plus](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html?sensecap_affiliate=Rnxy6Vk&referring_service=link) |
 | Display | ST7735 1.8-inch TFT, 160×128 |
 | Button | Normally-open tactile push button |
 | Optional amplifier | MAX98357A I2S amplifier module |
