@@ -240,16 +240,13 @@ Either install `sfx_data.h` beside the sketch or set:
 - [MAX98357A I2S amplifier](https://www.amazon.com/s?k=MAX98357A+I2S+amplifier)
 - [Tactile push buttons](https://www.amazon.com/s?k=tactile+push+button+arduino)
 
-Replace or add your exact affiliate links before publishing.
-
 ## Brand Social Links
 
-- [Mini Builds on YouTube](https://www.youtube.com/@minibuildslabza)
-- [Mini Builds on GitHub](https://github.com/MiniBuildsLabZA)
-- [Mini Builds on Instagram](https://www.instagram.com/minibuildslabza)
-- [Mini Builds on TikTok](https://www.tiktok.com/@minibuildslabza)
+- [MiniBuildsLabZA on YouTube](https://www.youtube.com/@minibuildslabza)
+- [MiniBuildsLabZA on GitHub](https://github.com/MiniBuildsLabZA)
+- [MiniBuildsLabZA on Instagram](https://www.instagram.com/minibuildslabza)
+- [MiniBuildsLabZA on TikTok](https://www.tiktok.com/@minibuildslabza)
 
-Verify the exact channel and username links before publication.
 
 ## Repository
 
