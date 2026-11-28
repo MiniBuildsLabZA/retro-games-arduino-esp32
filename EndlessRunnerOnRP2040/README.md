@@ -4,8 +4,7 @@ A rooftop endless runner built for the Seeed XIAO RP2040 Plus and a 160×128 ST7
 
 [![Roof Rush — watch the demo](../covers/roofrush.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
 
-> **Demo:** [Watch Roof Rush on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)  
-> Replace `YOUR_VIDEO_ID` with the final YouTube video ID.
+> **Demo:** [Watch Roof Rush on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
 
 ## About
 
@@ -236,7 +235,7 @@ Either install `sfx_data.h` beside the sketch or set:
 
 ## Related Products
 
-- [XIAO RP2040 Plus](https://www.seeedstudio.com/affiliate-placeholder)
+- [XIAO RP2040 Plus](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html?sensecap_affiliate=Rnxy6Vk&referring_service=link)
 - [ST7735 1.8-inch TFT display](https://www.amazon.com/s?k=ST7735+1.8+inch+160x128+TFT)
 - [MAX98357A I2S amplifier](https://www.amazon.com/s?k=MAX98357A+I2S+amplifier)
 - [Tactile push buttons](https://www.amazon.com/s?k=tactile+push+button+arduino)
@@ -245,10 +244,10 @@ Replace or add your exact affiliate links before publishing.
 
 ## Brand Social Links
 
-- [Mini Builds on YouTube](https://www.youtube.com/@MiniBuilds)
+- [Mini Builds on YouTube](https://www.youtube.com/@minibuildslabza)
 - [Mini Builds on GitHub](https://github.com/MiniBuildsLabZA)
-- [Mini Builds on Instagram](https://www.instagram.com/minibuilds/)
-- [Mini Builds on TikTok](https://www.tiktok.com/@minibuilds)
+- [Mini Builds on Instagram](https://www.instagram.com/minibuildslabza)
+- [Mini Builds on TikTok](https://www.tiktok.com/@minibuildslabza)
 
 Verify the exact channel and username links before publication.
 
@@ -265,4 +264,4 @@ Educational and hobby use. Check individual asset and library licenses before co
 
 ---
 
-Built by **Mini Builds Lab**
+Built by **MiniBuildsLabZA**
