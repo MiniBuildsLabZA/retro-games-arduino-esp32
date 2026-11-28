@@ -2,9 +2,9 @@
 
 A rooftop endless runner built for the Seeed XIAO RP2040 Plus and a 160×128 ST7735 TFT display.
 
-[![Roof Rush — watch the demo](../covers/roofrush.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Roof Rush — watch the demo](../covers/roofrush.jpg)](https://youtube.com/shorts/E01n6VrbcRY?si=FRsUeZexObP9P06Z)
 
-> **Demo:** [Watch Roof Rush on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+> **Demo:** [Watch Roof Rush on YouTube](https://youtube.com/shorts/E01n6VrbcRY?si=FRsUeZexObP9P06Z)
 
 ## About
 
